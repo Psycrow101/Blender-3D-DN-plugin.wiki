@@ -46,12 +46,16 @@ The object is a collision primitive. There are 4 types:
 
 ![5](https://github.com/user-attachments/assets/4bc102bb-c471-45d8-88ec-9da141249ff7)
 
+_NOTE: The collision object name is only available in MSH since version 11._
+
+### Box Collision
 Box collision is a regular primitive with 6 faces. It can be rotated and scaled.
 
-Sphere collision is a sphere-shaped primitive. It has only a center position and a radius determined by the scale of the object.
+### Sphere Collision
+Sphere collision is a sphere-shaped primitive. It has only a center position and a radius determined by the scale of the object. Each scale axis must be the same and greater than zero.
 
-Capsule collision is a sphere-shaped primitive. Unlike a sphere, it has rotation and height.
+### Capsule Collision
+Capsule collision is a sphere-shaped primitive. Unlike a sphere, it has rotation and height. Scale.x and scale.y must be the same and greater than zero. Scale.z defines the height of the capsule and must be greater than zero.
 
+### Mesh Collision
 Mesh collision contains vertices and polygons, like a Mesh object. It is used to create complex-shaped collisions.
-
-_NOTE: The collision object name is only available in MSH since version 11._
